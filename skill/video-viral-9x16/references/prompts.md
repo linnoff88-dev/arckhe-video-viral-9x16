@@ -1,10 +1,10 @@
-# Biblioteca de prompts (geração de mídia)
+# Biblioteca de prompts (geraçêo de mídia)
 
-Os prompts abaixo foram **reconstruídos a partir do que foi gerado** nos dois vídeos do INEMACCBOT (as chamadas originais não ficaram registradas). Eles reproduzem as mesmas cenas e servem de modelo: troque produto, personagem e cores.
+Os prompts abaixo foram **reconstruídos a partir do que foi gerado** nos dois vídeos do INEMACCBOT (as chamadas originais nêo ficaram registradas). Eles reproduzem as mesmas cenas e servem de modelo: troque produto, personagem e cores.
 
 Regras gerais:
 - Prompts de **imagem e vídeo em inglês** (os modelos seguem melhor). Texto que deve aparecer na tela fica no idioma final.
-- **Não peça texto legível dentro do vídeo gerado.** Telas, cards e painéis saem com "texto falso". Todo texto real entra pelo overlay (`scenes.js`).
+- **Nêo peça texto legível dentro do vídeo gerado.** Telas, cards e painéis saem com "texto falso". Todo texto real entra pelo overlay (`scenes.js`).
 - Gere **um personagem-mestre primeiro** e passe como `references` em todos os clipes. É isso que mantém o mesmo rosto em todas as cenas.
 - `generate_video` deve ser chamado pelo agente principal, nunca por um subagente.
 
@@ -58,7 +58,7 @@ Shot 9 (20.2-22s): finished results fly out as floating panels (images, charts, 
 Smooth camera moves, volumetric light, high contrast, photorealistic, no readable text.
 ```
 
-### Clipe B - "orquestração e monitoramento" (16 s)
+### Clipe B - "orquestraçêo e monitoramento" (16 s)
 
 ```text
 Cinematic vertical commercial, same man from the reference image, dark navy background with amber and cyan holograms.
@@ -104,16 +104,16 @@ Shot 4 (6-10s): pull back to reveal him standing, arms crossed, in an immense ha
 robots at glowing teal desks, cards streaming to each desk, central light beam. Photorealistic, epic scale, no text.
 ```
 
-## 3. Narração (`generate_speech`)
+## 3. Narraçêo (`generate_speech`)
 
-Leia o skill `tts-prompter` antes. Gere **duas versões com vozes diferentes** e escolha ouvindo (energia, clareza, duração).
+Leia o skill `tts-prompter` antes. Gere **duas versões com vozes diferentes** e escolha ouvindo (energia, clareza, duraçêo).
 
-| Vídeo | Vozes testadas | Escolhida | Duração |
+| Vídeo | Vozes testadas | Escolhida | Duraçêo |
 |---|---|---|---|
 | 1 (explicativo) | Fenrir, Orus | **Fenrir** (empolgado) | 50,9 s |
 | 2 ("Você já tá usando?") | Puck, Fenrir | **Puck** (animado, mais rápido) | 45,0 s |
 
-`language_code: "pt-BR"`. Formato do prompt: instrução de estilo em uma linha + texto falado.
+`language_code: "pt-BR"`. Formato do prompt: instruçêo de estilo em uma linha + texto falado.
 
 ```text
 Leia como um locutor brasileiro de anúncio viral de tecnologia: energia alta, ritmo rápido, sorriso na voz,
@@ -144,7 +144,7 @@ Instrumental only, no vocals.
 
 ## 5. Efeitos sonoros (`generate_sound_effect`)
 
-Kit padrão (deixe o modelo escolher a duração):
+Kit padrêo (deixe o modelo escolher a duraçêo):
 
 | Arquivo | Prompt |
 |---|---|

@@ -274,7 +274,7 @@ function notif(ctx, y, title, msg, kind, p, a) {
 function S8_monitor(ctx, t) {
   const a = TT.c13, b = TT.c15; if (t < a || t > b) return;
   const N = [
-    { y: 200, title: 'INEMACCBOT', msg: 'Fluxo promoavatar · aguardando aprovação', kind: 'dot', w: 'acompanha', after: 23.6, d: 0.0 },
+    { y: 200, title: 'INEMACCBOT', msg: 'Fluxo promoavatar · aguardando aprovaçêo', kind: 'dot', w: 'acompanha', after: 23.6, d: 0.0 },
     { y: 375, title: 'INEMACCBOT', msg: 'Job concluído · skill executada', kind: 'check', w: 'tempo', after: 25.0, d: -0.05 },
     { y: 550, title: 'INEMACCBOT', msg: '3 tarefas na fila · workers ativos', kind: 'play', w: 'telegram', after: 26.5, d: -0.05 },
   ];
@@ -372,9 +372,9 @@ function S11_free2(ctx, t) {
 function S12_platform(ctx, t) {
   const a = TT.c18, b = TT.c19; if (t < a || t > b) return;
   topShade(ctx, env(t, a, b, 0.2, 0.12), 980);
-  const tm = at('maior', 37.7) - 0.08, te = at('educação', 38.5) - 0.08, tb = at('brasil', 39.8) - 0.06;
+  const tm = at('maior', 37.7) - 0.08, te = at('educaçêo', 38.5) - 0.08, tb = at('brasil', 39.8) - 0.06;
   txt(ctx, 'NA MAIOR PLATAFORMA DE', W / 2, 230, { font: 'MBlack', size: 56, alpha: env(t, tm, b, 0.15, 0.12), stroke: 'rgba(0,0,0,0.75)', sw: 10 });
-  txt(ctx, 'EDUCAÇÃO EM TECNOLOGIA', W / 2, 305, { font: 'MBlack', size: 56, alpha: env(t, te, b, 0.15, 0.12), stroke: 'rgba(0,0,0,0.75)', sw: 10 });
+  txt(ctx, 'EDUCAÇêO EM TECNOLOGIA', W / 2, 305, { font: 'MBlack', size: 56, alpha: env(t, te, b, 0.15, 0.12), stroke: 'rgba(0,0,0,0.75)', sw: 10 });
   txt(ctx, 'DO BRASIL', W / 2, 440, { font: 'Anton', size: 170, color: (c, s) => goldGrad(c, -s / 2, s / 2), glow: 'rgba(255,170,0,0.85)', blur: 35, stroke: 'rgba(0,0,0,0.75)', sw: 12, alpha: env(t, tb, b, 0.08, 0.12), scale: lerp(1.5, 1, eOut5(prog(t, tb, tb + 0.2))) });
   const langs = [['PT', 'PORTUGUÊS', 'português', 40.5], ['ES', 'ESPAÑOL', 'espanhol', 41.2], ['EN', 'ENGLISH', 'inglês', 41.8]];
   const xs = [W / 2 - 340, W / 2, W / 2 + 340];
