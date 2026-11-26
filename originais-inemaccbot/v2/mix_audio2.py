@@ -3,7 +3,7 @@
 (2) mix Puck narration + ducked remix + SFX cues into v2/out/audio_mix.wav (48.0s)."""
 import json, subprocess, collections
 import numpy as np
-ROOT = '/home/ubuntu/inemaccbot_video'
+ROOT = '/home/ubuntu/ARCKHÉccbot_video'
 A1, A2 = f'{ROOT}/audio', f'{ROOT}/v2/audio'
 OUT = f'{ROOT}/v2/out'
 DUR = 48.0

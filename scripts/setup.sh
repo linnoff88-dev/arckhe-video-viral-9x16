@@ -5,5 +5,5 @@ for cmd in python3 node npm ffmpeg ffprobe; do command -v "$cmd" >/dev/null || {
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 (cd skill/video-viral-9x16/templates/engine && npm ci --no-audit --no-fund)
-(cd exemplo-inemaccbot-v2/engine && npm ci --no-audit --no-fund)
+(cd exemplo-ARCKHÉccbot-v2/engine && npm ci --no-audit --no-fund)
 echo 'Setup OK. Use .venv/bin/python scripts/viral.py --help'

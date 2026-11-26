@@ -13,7 +13,7 @@ function drawFrame(ctx, t) {
 function sfxCues() {
   const ev = []; const add = (t, k, g = 1) => ev.push({ t: +Math.max(0, t).toFixed(3), k, g });
   add(0.0, 'scratch', 1.0); add(0.02, 'impact', 0.9); add(at('tudo', 0.5) - 0.06, 'glitch', 0.6);
-  add(TT.c1 - 0.1, 'whoosh', 0.7); add(at('inema', 2.5) - 0.06, 'impact', 0.7);
+  add(TT.c1 - 0.1, 'whoosh', 0.7); add(at('ARCKHÉ', 2.5) - 0.06, 'impact', 0.7);
   add(1.6, 'riser', 0.75); add(4.64, 'subdrop', 1.0); add(4.64, 'impact', 0.8); add(at('graça', 4.4) + 0.24, 'pop', 0.8);
   add(TT.c3 - 0.1, 'whoosh', 0.55); add(TT.c4 - 0.1, 'whoosh', 0.6); add(at('agentes', 7.8) - 0.08, 'pop', 0.7);
   add(TT.c5 - 0.05, 'glitch', 0.5); add(at('jarvis', 9.5) - 0.08, 'impact', 0.7);
@@ -38,8 +38,8 @@ function sfxCues() {
   add(TT.c18 - 0.1, 'whoosh', 0.7); add(at('brasil', 39.8) - 0.08, 'impact', 0.6);
   [['português', 40.5], ['espanhol', 41.2], ['inglês', 41.8]].forEach(([w, a]) => add(at(w, a) - 0.08, 'pop', 0.7));
   add(TT.c19 - 0.1, 'whoosh', 0.9); add(at('corre', 42.8) - 0.06, 'impact', 0.8); add(at('corre', 42.8) - 0.04, 'glitch', 0.5);
-  add(at('inema.club', 43.2) - 0.08, 'subdrop', 0.9); add(at('inema.club', 43.2) + 0.3, 'chime', 0.7);
-  add(at('inema.club', 43.2) + 1.25, 'pop', 0.6); add(at('inema.club', 43.2) + 2.2, 'pop', 0.7);
+  add(at('ARCKHÉ AI', 43.2) - 0.08, 'subdrop', 0.9); add(at('ARCKHÉ AI', 43.2) + 0.3, 'chime', 0.7);
+  add(at('ARCKHÉ AI', 43.2) + 1.25, 'pop', 0.6); add(at('ARCKHÉ AI', 43.2) + 2.2, 'pop', 0.7);
   return ev;
 }
 

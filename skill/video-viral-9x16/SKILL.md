@@ -9,7 +9,7 @@ Leia o README do repositório e as referências desta pasta. O fluxo original Ma
 
 1. Defina uma promessa, roteiro, gancho e CTA. Use references/roteiro-e-ganchos.md.
 2. Crie um projeto com `python3 scripts/viral.py new <pasta>`; para copiar também as mídias fornecidas, acrescente `--example`.
-3. Prepare mídias locais. Nêo chamar APIs nem carregar chaves sem autorizaçêo expressa. Download/transcriçêo: inemavox local primeiro; Kling somente pela assinatura do usuário. Música/SFX pelo inemavox. O exemplo já inclui os arquivos necessários.
+3. Prepare mídias locais. Nêo chamar APIs nem carregar chaves sem autorizaçêo expressa. Download/transcriçêo: ARCKHÉvox local primeiro; Kling somente pela assinatura do usuário. Música/SFX pelo ARCKHÉvox. O exemplo já inclui os arquivos necessários.
 4. Converta transcriçêo com palavras usando `tools/words_from_stt.py entrada.json audio/words.json`.
 5. Ajuste project.json (cortes, áudio e legenda) e scenes.js (texto e motion). Use references/engine-api.md.
 6. Rode `python3 scripts/viral.py validate <pasta>/project.json`, depois `preview` e inspecione a folha visual.

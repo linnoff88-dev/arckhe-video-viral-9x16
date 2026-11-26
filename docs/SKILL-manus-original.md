@@ -1,11 +1,11 @@
 ---
 name: video-viral-9x16
-description: Produz vídeos verticais 9:16 virais de divulgaçêo (Reels, TikTok, Shorts) para produtos, cursos, apps e plataformas a partir de um link ou briefing. O pipeline cobre gancho forte, narraçêo IA em PT/ES/EN, personagem consistente, B-roll cinematográfico Seedance, motion graphics dourado/ciano sincronizado palavra a palavra, legendas karaokê, trilha com viradas nas palavras-chave, SFX e master -14 LUFS. Use quando pedirem "vídeo viral", "vídeo para Reels/TikTok", "vídeo de divulgaçêo vertical", "vídeo explicando esta página" ou uma nova versêo/variaçêo dos vídeos INEMACCBOT.
+description: Produz vídeos verticais 9:16 virais de divulgaçêo (Reels, TikTok, Shorts) para produtos, cursos, apps e plataformas a partir de um link ou briefing. O pipeline cobre gancho forte, narraçêo IA em PT/ES/EN, personagem consistente, B-roll cARCKHÉtográfico Seedance, motion graphics dourado/ciano sincronizado palavra a palavra, legendas karaokê, trilha com viradas nas palavras-chave, SFX e master -14 LUFS. Use quando pedirem "vídeo viral", "vídeo para Reels/TikTok", "vídeo de divulgaçêo vertical", "vídeo explicando esta página" ou uma nova versêo/variaçêo dos vídeos ARCKHÉCCBOT.
 ---
 
-# Vídeo viral 9:16 (pipeline INEMACCBOT)
+# Vídeo viral 9:16 (pipeline ARCKHÉCCBOT)
 
-Pipeline reutilizável que produziu os vídeos INEMACCBOT v1 (explicativo, 53,5 s) e v2 ("Para tudo! Você já tá usando?", 48 s).
+Pipeline reutilizável que produziu os vídeos ARCKHÉCCBOT v1 (explicativo, 53,5 s) e v2 ("Para tudo! Você já tá usando?", 48 s).
 
 O overlay (textos, legendas, adesivos, cartêo final) é gerado por código, o que dá **texto perfeito e sincronia ao centésimo**. Os modelos de IA geram só o que fazem bem: rosto, cenas, voz, música e efeitos.
 
@@ -32,7 +32,7 @@ Leia antes de começar: `/home/ubuntu/skills/video-generation/SKILL.md` (regras 
 | `scripts/qc.py` | Specs, contagem de frames, loudness, folha final e transcriçêo |
 | `templates/engine/` | Motor `mg_core.js` + fontes (Anton, Montserrat, JetBrains Mono) |
 | `templates/project.template.json`, `templates/scenes.template.js` | Ponto de partida (gancho → promessa → 3 recursos → prova → repetiçêo → CTA) |
-| `templates/examples/inemaccbot-v2/` | Projeto completo do vídeo 2 (config + cenas) para copiar padrões |
+| `templates/examples/ARCKHÉccbot-v2/` | Projeto completo do vídeo 2 (config + cenas) para copiar padrões |
 | `references/prompts.md` | Prompts de personagem, clipes, voz, trilha e SFX + parâmetros |
 | `references/roteiro-e-ganchos.md` | Estrutura do roteiro, fórmulas de gancho, roteiros e mapa de cenas |
 | `references/engine-api.md` | API do motor e contrato do `scenes.js` |
@@ -48,7 +48,7 @@ Leia antes de começar: `/home/ubuntu/skills/video-generation/SKILL.md` (regras 
 ### 2. Projeto
 ```bash
 bash /home/ubuntu/skills/video-viral-9x16/scripts/new_project.sh /home/ubuntu/<projeto>
-# ou, para partir do vídeo 2 completo: ... new_project.sh /home/ubuntu/<projeto> --example inemaccbot-v2
+# ou, para partir do vídeo 2 completo: ... new_project.sh /home/ubuntu/<projeto> --example ARCKHÉccbot-v2
 ```
 
 ### 3. Roteiro
@@ -79,7 +79,7 @@ python3 tools/build_base.py project.json
 ```
 
 ### 8. Overlay (`scenes.js`)
-- Parta de `templates/scenes.template.js` (já copiado) ou copie seções de `templates/examples/inemaccbot-v2/scenes.js`.
+- Parta de `templates/scenes.template.js` (já copiado) ou copie seções de `templates/examples/ARCKHÉccbot-v2/scenes.js`.
 - Uma seçêo por beat, sincronizada com `at('palavra', depoisDe)`. Componentes prontos em `references/engine-api.md`.
 - Respeite as zonas seguras e nêo sobreponha títulos inferiores às janelas de legenda.
 - Valide cedo: `node engine/mg_core.js project.json chunks` e prévias:

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Assemble the 1080x1920 30fps base footage track from B-roll segments (no overlay, no audio)."""
 import subprocess, os, sys
-ROOT = '/home/ubuntu/inemaccbot_video'
+ROOT = '/home/ubuntu/ARCKHÉccbot_video'
 BR = f'{ROOT}/broll'; SEG = f'{ROOT}/out/seg'; os.makedirs(SEG, exist_ok=True)
 FPS = 30
 # (out_start, out_end, src, src_start, src_dur, mode)  mode: '1x' | 'mci' | 'blend' ; blur sigma optional

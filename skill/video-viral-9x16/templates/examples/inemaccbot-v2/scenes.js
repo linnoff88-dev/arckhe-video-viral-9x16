@@ -1,4 +1,4 @@
-// scenes.js - INEMACCBOT v2 ("Para tudo! Você já tá usando o INEMACCBOT? Ele é de graça")
+// scenes.js - ARCKHÉCCBOT v2 ("Para tudo! Você já tá usando o ARCKHÉCCBOT? Ele é de graça")
 // Reference implementation of a full 48 s viral short for engine/mg_core.js.
 // Every section is a function S*(ctx, t) that draws only inside its time window (TT.* cut points from project.json)
 // and syncs its pops to narration words with at('word', afterSeconds).
@@ -28,12 +28,12 @@ function S1_hook(ctx, t) {
   const after = 1.3;
   const items = [['VOCÊ', at('você', after) - 0.04], ['JÁ', at('já', after) - 0.04], ['TÁ', at('tá', after) - 0.04], ['USANDO', at('usando', after) - 0.04], ['O', at('o', 2.5) - 0.04]];
   wordRow(ctx, t, items, 1395, { size: 74, alpha: ea });
-  const ti = at('inema', 2.5) - 0.05;
+  const ti = at('ARCKHÉ', 2.5) - 0.05;
   if (t >= ti) {
-    let size = 205; while (measure(ctx, 'INEMACCBOT?', 'Anton', size) > 1000) size -= 4;
+    let size = 205; while (measure(ctx, 'ARCKHÉCCBOT?', 'Anton', size) > 1000) size -= 4;
     const p = prog(t, ti, ti + 0.2);
     const gk = 1 - prog(t, ti, ti + 0.4);
-    glitchTxt(ctx, 'INEMACCBOT?', W / 2, 1565, { font: 'Anton', size, color: (c, s) => goldGrad(c, -s / 2, s / 2), stroke: 'rgba(0,0,0,0.85)', sw: 14, glow: 'rgba(255,170,0,0.9)', blur: 40, alpha: ea, scale: lerp(1.6, 1, eOut5(p)) * (1 + 0.025 * Math.sin((t - ti) * 12)) }, gk, Math.floor(t * 30) + 7);
+    glitchTxt(ctx, 'ARCKHÉCCBOT?', W / 2, 1565, { font: 'Anton', size, color: (c, s) => goldGrad(c, -s / 2, s / 2), stroke: 'rgba(0,0,0,0.85)', sw: 14, glow: 'rgba(255,170,0,0.9)', blur: 40, alpha: ea, scale: lerp(1.6, 1, eOut5(p)) * (1 + 0.025 * Math.sin((t - ti) * 12)) }, gk, Math.floor(t * 30) + 7);
   }
 }
 // S2: ELE É DE GRAÇA (phone burst) -- the first drop
@@ -185,16 +185,16 @@ function S7_plug(ctx, t) {
   ctx.shadowColor = GOLD; ctx.shadowBlur = t > to ? 60 : 30; ctx.fill(); ctx.shadowBlur = 0;
   icon(ctx, 'bot', 0, -8, 92, '#1A1000');
   ctx.restore();
-  txt(ctx, 'INEMACCBOT', hub[0], 1468, { font: 'MBlack', size: 34, ls: 3, alpha: ha, stroke: 'rgba(0,0,0,0.8)', sw: 8 });
+  txt(ctx, 'ARCKHÉCCBOT', hub[0], 1468, { font: 'MBlack', size: 34, ls: 3, alpha: ha, stroke: 'rgba(0,0,0,0.8)', sw: 8 });
   shock(ctx, t, to + 0.05, hub[0], hub[1], 110, 110, GOLD, 0.7);
 }
 // S8: realtime monitoring - push notifications + telegram
 function S8_monitor(ctx, t) {
   const a = TT.c13, b = TT.c15; if (t < a || t > b) return;
   const N = [
-    { y: 200, title: 'INEMACCBOT', msg: 'Fluxo promoavatar · aguardando aprovaçêo', kind: 'dot', w: 'acompanha', after: 23.6, d: 0.0 },
-    { y: 375, title: 'INEMACCBOT', msg: 'Job concluído · skill executada', kind: 'check', w: 'tempo', after: 25.0, d: -0.05 },
-    { y: 550, title: 'INEMACCBOT', msg: '3 tarefas na fila · workers ativos', kind: 'play', w: 'telegram', after: 26.5, d: -0.05 },
+    { y: 200, title: 'ARCKHÉCCBOT', msg: 'Fluxo promoavatar · aguardando aprovaçêo', kind: 'dot', w: 'acompanha', after: 23.6, d: 0.0 },
+    { y: 375, title: 'ARCKHÉCCBOT', msg: 'Job concluído · skill executada', kind: 'check', w: 'tempo', after: 25.0, d: -0.05 },
+    { y: 550, title: 'ARCKHÉCCBOT', msg: '3 tarefas na fila · workers ativos', kind: 'play', w: 'telegram', after: 26.5, d: -0.05 },
   ];
   const ea = env(t, a, b, 0.1, 0.15);
   topShade(ctx, ea * 0.85, 760);
@@ -308,7 +308,7 @@ function S12_platform(ctx, t) {
     ctx.restore();
   });
 }
-// S13: CORRE! INEMA.CLUB end card
+// S13: CORRE! ARCKHÉ AI end card
 function S13_end(ctx, t) {
   const a = TT.c19; if (t < a) return;
   const ea = prog(t, a, a + 0.15);
@@ -316,11 +316,11 @@ function S13_end(ctx, t) {
   const tc = at('corre', 42.8) - 0.05;
   const sh = (s) => (rnd(Math.floor(t * 30) * 7 + s) - 0.5) * 10 * (1 - prog(t, tc, tc + 0.6));
   glitchTxt(ctx, 'CORRE!', W / 2 + sh(1), 330 + sh(2), { font: 'Anton', size: 190, color: RED, stroke: 'rgba(0,0,0,0.8)', sw: 12, glow: 'rgba(255,40,70,0.9)', blur: 40, alpha: env(t, tc, 99, 0.05), scale: lerp(1.8, 1, eOut5(prog(t, tc, tc + 0.18))) }, 1 - prog(t, tc, tc + 0.45), Math.floor(t * 30) + 11);
-  const ti = at('inema.club', 43.2) - 0.05;
+  const ti = at('ARCKHÉ AI', 43.2) - 0.05;
   const ca = env(t, ti, 99, 0.05);
   if (ca > 0) {
     const oc = createCanvas(W, 320); const o = oc.getContext('2d');
-    txt(o, 'INEMA.CLUB', W / 2, 165, { font: 'Anton', size: 215, color: (c, s) => goldGrad(c, -s / 2, s / 2), glow: 'rgba(255,170,0,0.95)', blur: 50 });
+    txt(o, 'ARCKHÉ AI', W / 2, 165, { font: 'Anton', size: 215, color: (c, s) => goldGrad(c, -s / 2, s / 2), glow: 'rgba(255,170,0,0.95)', blur: 50 });
     const sp = prog(t, ti + 0.3, ti + 1.1);
     if (sp > 0 && sp < 1) { o.save(); o.globalCompositeOperation = 'source-atop'; const sx = lerp(-300, W + 300, sp); const g = o.createLinearGradient(sx - 160, 0, sx + 160, 0); g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(0.5, 'rgba(255,255,255,0.85)'); g.addColorStop(1, 'rgba(255,255,255,0)'); o.fillStyle = g; o.fillRect(0, 0, W, 320); o.restore(); }
     const sc = lerp(1.5, 1, eOut5(prog(t, ti, ti + 0.25))) * (1 + 0.02 * Math.sin((t - ti) * 3));
@@ -329,7 +329,7 @@ function S13_end(ctx, t) {
   txt(ctx, 'GRÁTIS · PORTUGUÊS · ESPAÑOL · ENGLISH', W / 2, 700, { font: 'MBlack', size: 34, ls: 2, color: CYAN, alpha: env(t, ti + 0.3, 99, 0.25) });
   const ph = eOut5(prog(t, ti + 0.45, ti + 0.95));
   imageCard(ctx, IMG.hero, W / 2, lerp(1150, 1010, ph), 900, { alpha: prog(t, ti + 0.45, ti + 0.7), scale: lerp(0.9, 1, ph), zoom: 1 + 0.04 * prog(t, ti + 0.5, DUR), glow: 'rgba(34,211,238,0.6)', border: 'rgba(34,211,238,0.85)' });
-  txt(ctx, '+ CURSO INEMACCBOT, VÍDEOS E APPS', W / 2, 1335, { font: 'MXBold', size: 38, color: '#fff', alpha: env(t, ti + 0.9, 99, 0.3) });
+  txt(ctx, '+ CURSO ARCKHÉCCBOT, VÍDEOS E APPS', W / 2, 1335, { font: 'MXBold', size: 38, color: '#fff', alpha: env(t, ti + 0.9, 99, 0.3) });
   ctaButton(ctx, t, ti + 1.3, 'ACESSE AGORA  ›', W / 2, 1490);
   fadeOut(ctx, t, 0.35);
 }
@@ -347,7 +347,7 @@ function drawFrame(ctx, t) {
 function sfxCues() {
   const ev = []; const add = (t, k, g = 1) => ev.push({ t: +Math.max(0, t).toFixed(3), k, g });
   add(0.0, 'scratch', 1.0); add(0.02, 'impact', 0.9); add(at('tudo', 0.5) - 0.06, 'glitch', 0.6);
-  add(TT.c1 - 0.1, 'whoosh', 0.7); add(at('inema', 2.5) - 0.06, 'impact', 0.7);
+  add(TT.c1 - 0.1, 'whoosh', 0.7); add(at('ARCKHÉ', 2.5) - 0.06, 'impact', 0.7);
   add(1.6, 'riser', 0.75); add(4.64, 'subdrop', 1.0); add(4.64, 'impact', 0.8); add(at('graça', 4.4) + 0.24, 'pop', 0.8);
   add(TT.c3 - 0.1, 'whoosh', 0.55); add(TT.c4 - 0.1, 'whoosh', 0.6); add(at('agentes', 7.8) - 0.08, 'pop', 0.7);
   add(TT.c5 - 0.05, 'glitch', 0.5); add(at('jarvis', 9.5) - 0.08, 'impact', 0.7);
@@ -372,8 +372,8 @@ function sfxCues() {
   add(TT.c18 - 0.1, 'whoosh', 0.7); add(at('brasil', 39.8) - 0.08, 'impact', 0.6);
   [['português', 40.5], ['espanhol', 41.2], ['inglês', 41.8]].forEach(([w, a]) => add(at(w, a) - 0.08, 'pop', 0.7));
   add(TT.c19 - 0.1, 'whoosh', 0.9); add(at('corre', 42.8) - 0.06, 'impact', 0.8); add(at('corre', 42.8) - 0.04, 'glitch', 0.5);
-  add(at('inema.club', 43.2) - 0.08, 'subdrop', 0.9); add(at('inema.club', 43.2) + 0.3, 'chime', 0.7);
-  add(at('inema.club', 43.2) + 1.25, 'pop', 0.6); add(at('inema.club', 43.2) + 2.2, 'pop', 0.7);
+  add(at('ARCKHÉ AI', 43.2) - 0.08, 'subdrop', 0.9); add(at('ARCKHÉ AI', 43.2) + 0.3, 'chime', 0.7);
+  add(at('ARCKHÉ AI', 43.2) + 1.25, 'pop', 0.6); add(at('ARCKHÉ AI', 43.2) + 2.2, 'pop', 0.7);
   return ev;
 }
 

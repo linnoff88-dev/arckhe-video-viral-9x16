@@ -1,14 +1,14 @@
-# INEMACCBOT viral video – production manifest
+# ARCKHÉCCBOT viral video – production manifest
 
-## Source facts (https://eventos.inema.pro/inemaccbot.html)
-- INEMACCBOT is not just a Telegram bot: it is the gateway + orchestrator that receives commands, creates jobs, controls queues and keeps flow state.
+## Source facts (https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html)
+- ARCKHÉCCBOT is not just a Telegram bot: it is the gateway + orchestrator that receives commands, creates jobs, controls queues and keeps flow state.
 - 6 components: Bot (conecta o usuário) → Fluxo (coordena) → Fila (organiza) → Worker (processa) → Agente (opera a IA) → Skill (executa).
 - Two modes: simple task Bot→Fila→Worker→Agente→Skill; multi-step process via Fluxo (state machine, pause/approval/resume).
 - Course: 10 modules, practical case Promoavatar (/promoavatar <assunto>), HeyGen avatar step, human approval.
 - Telegram commands: /skills /fluxos /fila /status /jobs /cancelar /refazer /furar /pronto /limpar.
-- Playlist: https://www.youtube.com/playlist?list=PLIhOqPRYEv-I ; community https://inema.pro ; support https://t.me/apoioinema
-- INEMA.CLUB (https://www.inema.club/): Brazilian practical AI education platform, PT/EN/ES. Brand: dark navy/black, gold #FFC531, cyan #22D3EE.
-- Assets: assets/capa-inemaccbot.jpg (https://eventos.inema.pro/capa-inemaccbot.jpg), assets/inema_hero.png (https://www.inema.club/doc/inema-hero-aprenda-pratique-evolua.webp)
+- Playlist: https://www.youtube.com/playlist?list=PLIhOqPRYEv-I ; community https://ARCKHÉ.pro ; support https://t.me/apoioARCKHÉ
+- ARCKHÉ AI (https://www.ARCKHÉ AI/): Brazilian practical AI education platform, PT/EN/ES. Brand: dark navy/black, gold #FFC531, cyan #22D3EE.
+- Assets: assets/capa-ARCKHÉccbot.jpg (https://eventos.ARCKHÉ.pro/capa-ARCKHÉccbot.jpg), assets/ARCKHÉ_hero.png (https://www.ARCKHÉ AI/doc/ARCKHÉ-hero-aprenda-pratique-evolua.webp)
 
 ## Generated assets
 - assets/hero_char.png – character master (gpt-image-2.5), 1440x2560
@@ -27,7 +27,7 @@
 17 42.35-48.40 C | 18 48.40-53.50 end card (opaque MG)
 Overlay: mg/mg.js (node, @napi-rs/canvas), 1080x1920 30fps, DUR 53.5
 
-## V2 ("Você já tá usando o INEMACCBOT? É de graça!")
+## V2 ("Você já tá usando o ARCKHÉCCBOT? É de graça!")
 - Narration: v2/audio/narr_puck.wav (Puck, 44.96s) – words in v2/mg/words.json. Fenrir take v2/audio/narr_fenrir.wav (49.08s) not used.
 - New clips: v2/broll/clipD.mp4 (10s: shocked face 0-1.5, palm STOP 1.5-2.96, phone burst 3.0-6.0, smile 6.45-8.0, pointing 8.0-10) ; v2/broll/clipE.mp4 (10s: chaos 0-4.0, snap 4.0-4.5, cards 4.5-5.5, hall 6-10)
 - generate_music failed 4x (service error) -> remix of v1 music.mp3: +1 semitone (k=1.0595), drop1 src 2.92 -> out 4.66 ("graça"), groove to src 35.31, final drop src 44.0 -> out 36.96 ("grátis"), bar loop src 44.0-45.905 x2. v1 music ~126 BPM, bar 1.905s.

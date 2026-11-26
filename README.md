@@ -1,6 +1,6 @@
 ï»¿# video-viral-9x16
 
-[![VêÂ­deos verticais](guia/assets/banner.jpg)](https://inematds.github.io/video-viral-9x16/guia/)
+[![VêÂ­deos verticais](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **[PortuguêÂªs](README.md) êÂ· [English](README.en.md) êÂ· [EspaêÂ±ol](README.es.md)**
 
@@ -10,20 +10,20 @@ O video-viral-9x16 êÂ© um kit de produêÂ§êÂ£o de vêÂ­deos ve
 
 ## Guia de uso
 
-[Guia completo](https://inematds.github.io/video-viral-9x16/guia/)
+[Guia completo](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 ## Executar
 
 ```bash
-git clone https://github.com/inematds/video-viral-9x16.git
+git clone https://github.com/linnoff88-dev/video-viral-9x16.git
 cd video-viral-9x16
 bash scripts/setup.sh
-.venv/bin/python scripts/viral.py validate exemplo-inemaccbot-v2/project.json
-.venv/bin/python scripts/viral.py preview exemplo-inemaccbot-v2/project.json
-.venv/bin/python scripts/viral.py build exemplo-inemaccbot-v2/project.json
+.venv/bin/python scripts/viral.py validate exemplo-ARCKHÉccbot-v2/project.json
+.venv/bin/python scripts/viral.py preview exemplo-ARCKHÉccbot-v2/project.json
+.venv/bin/python scripts/viral.py build exemplo-ARCKHÉccbot-v2/project.json
 ```
 
-SaêÂ­da: `exemplo-inemaccbot-v2/out/INEMACCBOT_v2_9x16.mp4`.
+SaêÂ­da: `exemplo-ARCKHÉccbot-v2/out/ARCKHÉCCBOT_v2_9x16.mp4`.
 
 ```bash
 .venv/bin/python scripts/viral.py new ../meu-video --example
@@ -36,14 +36,14 @@ python3 -m unittest discover -s tests
 ## ConteêÂºdo
 
 - `skill/video-viral-9x16/`: skill local, scripts canêÂ´nicos, motor, fontes, modelos e referêÂªncias.
-- `exemplo-inemaccbot-v2/`: exemplo completo de 48 segundos, com mêÂ­dias em portuguêÂªs.
-- `originais-inemaccbot/`: fontes histêÂ³ricas v1/v2 preservadas.
+- `exemplo-ARCKHÉccbot-v2/`: exemplo completo de 48 segundos, com mêÂ­dias em portuguêÂªs.
+- `originais-ARCKHÉccbot/`: fontes histêÂ³ricas v1/v2 preservadas.
 - `docs/`: documentos adicionais e skill Manus original.
 - `GUIA-videos-virais-9x16.pdf`: guia original fornecido.
 
 ## MêÂ­dias e limites
 
-O render êÂ© local, sem API. Novas mêÂ­dias nêÂ£o sêÂ£o geradas automaticamente. Para download e transcriêÂ§êÂ£o, use inemavox local e exporte tempos por palavra; `tools/words_from_stt.py` aceita JSON com `words` ou `segments[].words`. Chamadas a provedores externos exigem autorizaêÂ§êÂ£o explêÂ­cita. A skill original menciona ferramentas Manus; esses comandos histêÂ³ricos nêÂ£o sêÂ£o dependêÂªncias deste projeto.
+O render êÂ© local, sem API. Novas mêÂ­dias nêÂ£o sêÂ£o geradas automaticamente. Para download e transcriêÂ§êÂ£o, use ARCKHÉvox local e exporte tempos por palavra; `tools/words_from_stt.py` aceita JSON com `words` ou `segments[].words`. Chamadas a provedores externos exigem autorizaêÂ§êÂ£o explêÂ­cita. A skill original menciona ferramentas Manus; esses comandos histêÂ³ricos nêÂ£o sêÂ£o dependêÂªncias deste projeto.
 
 ê¢â¬ÅViralê¢â¬Â nomeia o estilo e nêÂ£o garante alcance. O QC verifica frames, dimensêÂµes e presenêÂ§a de êÂ¡udio, e informa loudness; revisêÂ£o visual e auditiva continua necessêÂ¡ria. Os arquivos originais foram fornecidos pelo usuêÂ¡rio; nêÂ£o foi atribuêÂ­da uma nova licenêÂ§a êÂ s mêÂ­dias ou fontes de terceiros.
 

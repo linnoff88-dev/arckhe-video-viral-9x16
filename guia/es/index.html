@@ -6,9 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>video-viral-9x16 — Del guion al vídeo vertical</title>
 <meta name="description" content="Kit local de vídeo vertical: escenas, subtítulos, mezcla y renderizado, con un ejemplo completo y validación.">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/video-viral-9x16/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/video-viral-9x16/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/video-viral-9x16/guia/es/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -40,8 +40,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -109,9 +109,9 @@ body.light nav{background:rgba(246,247,249,.95)} nav .wrap{gap:12px} nav .brand{
   <a class="brand" href="#top"><span class="emoji">🎬</span> video-viral-9x16</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     
@@ -121,7 +121,7 @@ body.light nav{background:rgba(246,247,249,.95)} nav .wrap{gap:12px} nav .brand{
     
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span> 
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/video-viral-9x16" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/video-viral-9x16" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -134,7 +134,7 @@ body.light nav{background:rgba(246,247,249,.95)} nav .wrap{gap:12px} nav .brand{
       <p class="lead">Transforma clips, voz y una idea clara en un vídeo con cortes, palabras destacadas y sonido sincronizado.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guía</a>
-        <a class="btn ghost" href="https://github.com/inematds/video-viral-9x16" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/video-viral-9x16" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner-es.jpg" alt="Kit de producción de vídeos verticales"></figure> 
@@ -177,7 +177,7 @@ body.light nav{background:rgba(246,247,249,.95)} nav .wrap{gap:12px} nav .brand{
   <p class="sub">Recomendado: Linux, Node.js 18+, Python 3.10+ y FFmpeg con ffprobe. La instalación descarga dependencias; el renderizado usa archivos locales.</p>
   <div class="grid g3">
     <div class="card"><h3>Preparar el entorno</h3><p>Clona el repositorio e instala las dependencias de Python en un entorno aislado y el motor Canvas en Node.</p><pre><span class="c"># comando</span>
-git clone https://github.com/inematds/video-viral-9x16.git
+git clone https://github.com/linnoff88-dev/video-viral-9x16.git
 cd video-viral-9x16
 bash scripts/setup.sh</pre></div>
     
@@ -189,9 +189,9 @@ bash scripts/setup.sh</pre></div>
   <h2>Primero reproduce el ejemplo. Después personalízalo.</h2>
   <p class="sub">Ejecuta los comandos desde la raíz del repositorio. El ejemplo contiene clips, narración, música, efectos y transcripción.</p>
 
-<div class="step"><div class="b">1</div><div><h3>Valida los archivos de entrada</h3><p>El validador comprueba los archivos, la continuidad de los cortes y los tiempos de las palabras.</p><pre>.venv/bin/python scripts/viral.py validate exemplo-inemaccbot-v2/project.json</pre></div></div>
-<div class="step"><div class="b">2</div><div><h3>Mira seis momentos</h3><p>Abre out/prev/review.jpg dentro de la carpeta del ejemplo. Revisa el texto, el rostro y el contraste.</p><pre>.venv/bin/python scripts/viral.py preview exemplo-inemaccbot-v2/project.json</pre></div></div>
-<div class="step"><div class="b">3</div><div><h3>Genera el vídeo</h3><p>El comando vuelve a generar la música, la base, la mezcla, el MP4 y la revisión técnica. La interpolación de cámara lenta puede tardar. Cada etapa tiene un límite de 30 minutos.</p><pre>.venv/bin/python scripts/viral.py build exemplo-inemaccbot-v2/project.json</pre></div></div>
+<div class="step"><div class="b">1</div><div><h3>Valida los archivos de entrada</h3><p>El validador comprueba los archivos, la continuidad de los cortes y los tiempos de las palabras.</p><pre>.venv/bin/python scripts/viral.py validate exemplo-ARCKHÉccbot-v2/project.json</pre></div></div>
+<div class="step"><div class="b">2</div><div><h3>Mira seis momentos</h3><p>Abre out/prev/review.jpg dentro de la carpeta del ejemplo. Revisa el texto, el rostro y el contraste.</p><pre>.venv/bin/python scripts/viral.py preview exemplo-ARCKHÉccbot-v2/project.json</pre></div></div>
+<div class="step"><div class="b">3</div><div><h3>Genera el vídeo</h3><p>El comando vuelve a generar la música, la base, la mezcla, el MP4 y la revisión técnica. La interpolación de cámara lenta puede tardar. Cada etapa tiene un límite de 30 minutos.</p><pre>.venv/bin/python scripts/viral.py build exemplo-ARCKHÉccbot-v2/project.json</pre></div></div>
 <div class="step"><div class="b">4</div><div><h3>Crea tu versión</h3><p>La copia incluye los archivos multimedia. Elige una carpeta nueva y después modifica los textos en scenes.js y los cortes en project.json.</p><pre>.venv/bin/python scripts/viral.py new ../meu-video --example</pre></div></div>
 <div class="step"><div class="b">5</div><div><h3>Usa tus propios archivos multimedia</h3><p>Sin --example, obtienes una estructura que debes completar. Añade clips, narración, música, SFX y una transcripción con tiempos por palabra.</p><pre>.venv/bin/python scripts/viral.py new ../novo-video
 # Después de preparar los archivos:
@@ -200,9 +200,9 @@ bash scripts/setup.sh</pre></div>
 
 <section id="exemplos"><div class="wrap">
   <span class="chip">Ejemplos</span>
-  <h2>El ejemplo INEMACCBOT v2</h2>
+  <h2>El ejemplo ARCKHÉCCBOT v2</h2>
   <p class="sub">48 segundos, 20 fragmentos en el montaje, vídeo de 1080 × 1920 a 30 fps. Contenido y archivos multimedia del kit original, en portugués.</p>
-<div class="ex"><figure><img src="../assets/review.jpg" alt="Seis fotogramas del ejemplo original en portugués" loading="lazy"><figcaption>Vista previa renderizada con el motor local. Texto del ejemplo en portugués.</figcaption></figure><div class="card"><h3>Archivos de salida</h3><p>El vídeo se guarda en exemplo-inemaccbot-v2/out/INEMACCBOT_v2_9x16.mp4. La hoja técnica se guarda en out/qc/final_sheet.jpg. El control de calidad (QC) informa de la sonoridad; la revisión humana debe comprobar la voz, la música y la legibilidad.</p><p><a href="../../GUIA-videos-virais-9x16.pdf">Descargar la guía original en PDF (en portugués)</a></p><p><a href="https://github.com/inematds/video-viral-9x16/tree/main/skill/video-viral-9x16/references">Biblioteca de prompts y referencias (en portugués)</a></p></div></div>
+<div class="ex"><figure><img src="../assets/review.jpg" alt="Seis fotogramas del ejemplo original en portugués" loading="lazy"><figcaption>Vista previa renderizada con el motor local. Texto del ejemplo en portugués.</figcaption></figure><div class="card"><h3>Archivos de salida</h3><p>El vídeo se guarda en exemplo-ARCKHÉccbot-v2/out/ARCKHÉCCBOT_v2_9x16.mp4. La hoja técnica se guarda en out/qc/final_sheet.jpg. El control de calidad (QC) informa de la sonoridad; la revisión humana debe comprobar la voz, la música y la legibilidad.</p><p><a href="../../GUIA-videos-virais-9x16.pdf">Descargar la guía original en PDF (en portugués)</a></p><p><a href="https://github.com/linnoff88-dev/video-viral-9x16/tree/main/skill/video-viral-9x16/references">Biblioteca de prompts y referencias (en portugués)</a></p></div></div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
@@ -217,8 +217,8 @@ bash scripts/setup.sh</pre></div>
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">Node Canvas</div><div class="pill">FFmpeg</div>
     <p style="margin-top:18px">video-viral-9x16 · Contenido educativo gratuito ·
-      <a href="https://github.com/inematds/video-viral-9x16">inematds/video-viral-9x16</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/video-viral-9x16">linnoff88-dev/video-viral-9x16</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

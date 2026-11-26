@@ -2,7 +2,7 @@
 """Preview v2 overlay frames over the matching source frames (without needing base.mp4)."""
 import ast, re, subprocess, sys, os
 from PIL import Image
-ROOT = '/home/ubuntu/inemaccbot_video'
+ROOT = '/home/ubuntu/ARCKHÉccbot_video'
 src = open(f'{ROOT}/build_base2.py').read()
 SEGS = ast.literal_eval(re.search(r'SEGS = (\[.*?\n\])', src, re.S).group(1))
 SRC = {'A': f'{ROOT}/broll/clipA.mp4', 'B': f'{ROOT}/broll/clipB.mp4', 'C': f'{ROOT}/broll/clipC.mp4',

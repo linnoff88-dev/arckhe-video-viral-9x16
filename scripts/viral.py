@@ -58,7 +58,7 @@ def main():
     if args.command=='new':
         if args.directory.exists(): raise ValueError('Destination already exists; choose a new directory')
         if args.example:
-            shutil.copytree(ROOT/'exemplo-inemaccbot-v2',args.directory,ignore=shutil.ignore_patterns('out','node_modules','music_remix.wav'))
+            shutil.copytree(ROOT/'exemplo-ARCKHÉccbot-v2',args.directory,ignore=shutil.ignore_patterns('out','node_modules','music_remix.wav'))
             run(['npm','ci','--no-audit','--no-fund'],args.directory/'engine')
         else: run(['bash',TOOLS/'new_project.sh',args.directory])
         return

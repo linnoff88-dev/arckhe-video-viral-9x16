@@ -5,7 +5,7 @@ Step 1:  manus-speech-to-text audio/narracao.wav -g word      (writes narracao_t
 Step 2:  python3 words_from_stt.py audio/narracao_transcription_<ts>.json audio/words.json
 
 The table (index, start, end, word) is what you use to choose cut points ("timeline") and at('word', after) anchors.
-Check brand names: STT may split or misspell them (e.g. "Inema CCBot?" -> two words). Display text is fixed in the
+Check brand names: STT may split or misspell them (e.g. "ARCKHÉ CCBot?" -> two words). Display text is fixed in the
 scenes/captions (captions.displayFix), never by editing timings.
 """
 import json, sys

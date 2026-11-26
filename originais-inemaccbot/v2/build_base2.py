@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """V2: assemble the 1080x1920 30fps base footage track (48.0s) from B-roll segments (no overlay, no audio)."""
 import subprocess, os, sys
-ROOT = '/home/ubuntu/inemaccbot_video'
+ROOT = '/home/ubuntu/ARCKHÉccbot_video'
 SEG = f'{ROOT}/v2/out/seg'; os.makedirs(SEG, exist_ok=True)
 FPS = 30
 DUR = 48.0
 # (out_start, out_end, src, src_start, src_dur, mode, blur)  mode: '1x' (retime by fps) | 'mci' | 'blend' | 'black'
 SEGS = [
     (0.00, 1.30, 'D', 1.55, 1.30, '1x', 0),      # palm STOP  - "Para tudo!"
-    (1.30, 3.95, 'D', 0.00, 1.45, 'mci', 0),     # shocked face slow-mo - "Você já tá usando o INEMACCBOT?"
+    (1.30, 3.95, 'D', 0.00, 1.45, 'mci', 0),     # shocked face slow-mo - "Você já tá usando o ARCKHÉCCBOT?"
     (3.95, 5.75, 'D', 3.10, 2.80, '1x', 0),      # phone burst (1.56x) - "Ele é de graça" (drop)
     (5.75, 7.30, 'D', 6.45, 1.55, '1x', 0),      # smile - "E olha o que ele faz"
     (7.30, 9.15, 'D', 8.10, 1.85, '1x', 0),      # pointing - "sistema de agentes"

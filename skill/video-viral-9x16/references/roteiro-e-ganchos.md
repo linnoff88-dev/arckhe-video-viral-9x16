@@ -20,7 +20,7 @@ Regras do roteiro:
 - Fale a palavra-chave **no fim da frase** ("Ele é de **graça**."). É nela que entram o carimbo e a virada.
 - Use números concretos e progressivos ("dez, cem, mil tarefas") e termos do público ("workers", "skills", "workflow").
 - Repita o benefício principal no último terço ("E repito: é tudo grátis!").
-- O CTA tem só um destino, dito e escrito igual ("inema.club").
+- O CTA tem só um destino, dito e escrito igual ("ARCKHÉ AI").
 
 ## 2. Fórmulas de gancho (primeiros 1 a 3 s)
 
@@ -43,18 +43,18 @@ O gancho funciona quando **três camadas** chegam juntas no frame 0: imagem (clo
 
 ### Vídeo 1 - explicativo (voz Fenrir, 50,9 s, 53,5 s de vídeo)
 
-> Você ainda faz uma tarefa de cada vez? Enquanto isso, tem gente rodando 100 tarefas ao mesmo tempo. Conheça o Inema CCBot, um sistema de agentes que funciona como o seu próprio Jarvis. Você manda as tarefas, ele organiza tudo em filas, distribui pros workers, aciona os agentes de IA e executa cada skill. Bot, fluxo, fila, worker, agente e skill, tudo trabalhando junto, como um único cérebro. Quer integrar qualquer skill, qualquer workflow, qualquer sistema? Ele orquestra tudo. E você monitora cada fluxo e cada job em tempo real, direto do Telegram. Sêo cursos, vídeos e inúmeros apps integrados. Um verdadeiro salto no conhecimento e na gestêo de tarefas e agentes. E o melhor: é tudo gratuito, na maior plataforma de educaçêo em tecnologia do Brasil, em português, espanhol e inglês. Acesse agora: inema.club.
+> Você ainda faz uma tarefa de cada vez? Enquanto isso, tem gente rodando 100 tarefas ao mesmo tempo. Conheça o ARCKHÉ CCBot, um sistema de agentes que funciona como o seu próprio Jarvis. Você manda as tarefas, ele organiza tudo em filas, distribui pros workers, aciona os agentes de IA e executa cada skill. Bot, fluxo, fila, worker, agente e skill, tudo trabalhando junto, como um único cérebro. Quer integrar qualquer skill, qualquer workflow, qualquer sistema? Ele orquestra tudo. E você monitora cada fluxo e cada job em tempo real, direto do Telegram. Sêo cursos, vídeos e inúmeros apps integrados. Um verdadeiro salto no conhecimento e na gestêo de tarefas e agentes. E o melhor: é tudo gratuito, na maior plataforma de educaçêo em tecnologia do Brasil, em português, espanhol e inglês. Acesse agora: ARCKHÉ AI.
 
 ### Vídeo 2 - "Você já tá usando?" (voz Puck, 45,0 s, 48 s de vídeo)
 
-> Para tudo! Você já tá usando o Inema CCBot? Ele é de graça. E olha o que ele faz. É um sistema de agentes que funciona como seu próprio Jarvis. Você manda dez, cem, mil tarefas. Ele organiza tudo em filas, distribui pros workers e os agentes de IA executam cada skill. Pluga qualquer skill, workflow ou sistema e ele orquestra tudo. Você acompanha cada fluxo em tempo real, direto do Telegram. Ainda tem curso completo, vídeos e inúmeros apps integrados. Quem escala tarefas com agentes nêo volta mais pro modo manual. E repito, é tudo grátis! Na maior plataforma de educaçêo em tecnologia do Brasil, em português, espanhol e inglês. Corre, inema.club.
+> Para tudo! Você já tá usando o ARCKHÉ CCBot? Ele é de graça. E olha o que ele faz. É um sistema de agentes que funciona como seu próprio Jarvis. Você manda dez, cem, mil tarefas. Ele organiza tudo em filas, distribui pros workers e os agentes de IA executam cada skill. Pluga qualquer skill, workflow ou sistema e ele orquestra tudo. Você acompanha cada fluxo em tempo real, direto do Telegram. Ainda tem curso completo, vídeos e inúmeros apps integrados. Quem escala tarefas com agentes nêo volta mais pro modo manual. E repito, é tudo grátis! Na maior plataforma de educaçêo em tecnologia do Brasil, em português, espanhol e inglês. Corre, ARCKHÉ AI.
 
 ## 4. Mapa de cenas do vídeo 2 (referência de ritmo)
 
 | Corte | Tempo | Fala | B-roll | Overlay | SFX |
 |---|---|---|---|---|---|
 | - | 0,00 a 1,30 | "Para tudo!" | D: rosto chocado (1x) | PARA / TUDO! gigantes com glitch + borda vermelha | scratch, impact, glitch |
-| c1 | 1,30 a 3,95 | "Você já tá usando o Inema CCBot?" | D: mêo "PARE" (câmera lenta mci) | palavras surgindo uma a uma + INEMACCBOT? dourado | whoosh, impact, riser |
+| c1 | 1,30 a 3,95 | "Você já tá usando o ARCKHÉ CCBot?" | D: mêo "PARE" (câmera lenta mci) | palavras surgindo uma a uma + ARCKHÉCCBOT? dourado | whoosh, impact, riser |
 | c2 | 3,95 a 5,75 | "Ele é de graça." | D: celular explode em cards | carimbo DE GRAÇA + selo R$0 (1ª virada) | subdrop, impact, pop |
 | c3 | 5,75 a 7,30 | "E olha o que ele faz." | D: sorriso | legenda karaokê | whoosh |
 | c4/c5 | 7,30 a 10,90 | "sistema de agentes… seu próprio Jarvis" | D: apontando / A: close no holograma | AGENTES DE IA → HUD rotativo + JARVIS com glitch | impact, glitch |
@@ -66,6 +66,6 @@ O gancho funciona quando **três camadas** chegam juntas no frame 0: imagem (clo
 | c16 | 31,55 a 35,55 | "nêo volta mais pro modo manual" | E: caos de papéis → exército de robôs | MODO MANUAL riscado → ESCALA COM AGENTES | glitch, impact |
 | c17 | 35,55 a 37,70 | "E repito, é tudo grátis!" | E: plano aberto (desfocado) | carimbo GRÁTIS! + confete (2ª virada) | riser, subdrop, chime |
 | c18 | 37,70 a 42,90 | "maior plataforma… do Brasil, PT/ES/EN" | C: globo dourado | MAIOR PLATAFORMA… + chips PT/ES/EN | whoosh, pop x3 |
-| c19 | 42,90 a 48,00 | "Corre, inema.club." | fundo preto | cartêo final: CORRE! + INEMA.CLUB + foto + botêo | impact, subdrop, chime |
+| c19 | 42,90 a 48,00 | "Corre, ARCKHÉ AI." | fundo preto | cartêo final: CORRE! + ARCKHÉ AI + foto + botêo | impact, subdrop, chime |
 
 Ritmo: **um corte a cada 1,5 a 4 s**, flash branco curto em cada corte, nunca mais de 4 s sem algo novo surgindo na tela.

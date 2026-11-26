@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Mix narration + ducked music + SFX cues (from mg/sfx_cues.json) into out/audio_mix.wav (53.5s)."""
 import json, subprocess, collections
-ROOT = '/home/ubuntu/inemaccbot_video'
+ROOT = '/home/ubuntu/ARCKHÉccbot_video'
 A = f'{ROOT}/audio'
 DUR = 53.5
 cues = json.load(open(f'{ROOT}/mg/sfx_cues.json'))

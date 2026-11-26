@@ -1,7 +1,7 @@
 #!/bin/bash
 # Create a new 9:16 viral-short project folder wired to the reusable engine and tools.
 #   bash new_project.sh <project_dir>                         -> starter project (project.json + scenes.js templates)
-#   bash new_project.sh <project_dir> --example inemaccbot-v2 -> copy of the full INEMACCBOT v2 reference project (config + scenes)
+#   bash new_project.sh <project_dir> --example ARCKHÉccbot-v2 -> copy of the full ARCKHÉCCBOT v2 reference project (config + scenes)
 # Result:
 #   <dir>/project.json  <dir>/scenes.js  <dir>/engine/ (mg_core.js + fonts + node_modules)  <dir>/tools/*.py
 #   <dir>/assets  <dir>/audio/sfx  <dir>/broll  <dir>/out
@@ -31,4 +31,4 @@ python3 -c "import numpy, PIL" 2>/dev/null || missing="$missing python:numpy/pil
 python3 -c "import librosa" 2>/dev/null || echo "note: librosa not installed (only needed for 'music_tool.py analyze'): pip install librosa"
 [ -n "$missing" ] && echo "MISSING:$missing"
 echo "project ready: $DIR"
-echo "next: put narration in audio/, transcribe locally with inemavox (word timestamps), then python3 tools/words_from_stt.py <stt.json> audio/words.json"
+echo "next: put narration in audio/, transcribe locally with ARCKHÉvox (word timestamps), then python3 tools/words_from_stt.py <stt.json> audio/words.json"

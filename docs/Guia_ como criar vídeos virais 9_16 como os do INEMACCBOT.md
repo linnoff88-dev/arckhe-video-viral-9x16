@@ -1,6 +1,6 @@
-# Guia: como criar vídeos virais 9:16 como os do INEMACCBOT
+# Guia: como criar vídeos virais 9:16 como os do ARCKHÉCCBOT
 
-Este guia registra **como os dois vídeos do INEMACCBOT foram feitos**, com os mesmos recursos, prompts, roteiros e código. Você pode usá-lo de dois jeitos:
+Este guia registra **como os dois vídeos do ARCKHÉCCBOT foram feitos**, com os mesmos recursos, prompts, roteiros e código. Você pode usá-lo de dois jeitos:
 
 1. **Pedindo ao Manus:** cole um dos pedidos prontos da seçêo 6. A skill `video-viral-9x16` faz o resto.
 2. **Rodando você mesmo:** use os scripts do kit (seçêo 7).
@@ -8,7 +8,7 @@ Este guia registra **como os dois vídeos do INEMACCBOT foram feitos**, com os m
 | Vídeo | Gancho | Duraçêo | Voz |
 |---|---|---|---|
 | 1 - explicativo | "Você ainda faz uma tarefa de cada vez?" | 53,5 s | Fenrir |
-| 2 - gatilho de atençêo | "Para tudo! Você já tá usando o INEMACCBOT? Ele é de graça." | 48 s | Puck |
+| 2 - gatilho de atençêo | "Para tudo! Você já tá usando o ARCKHÉCCBOT? Ele é de graça." | 48 s | Puck |
 
 ## 1. A ideia central do método
 
@@ -28,7 +28,7 @@ Por isso os textos nunca saem tortos ou com letras inventadas, cada palavra-chav
 | Sincronia | `manus-speech-to-text -g word` | Tempo de início e fim de cada palavra falada |
 | Personagem | `generate_image` (gpt-image-2.5) | Um "ator" fixo, usado como referência em todas as cenas |
 | Cenas | `generate_video` (Seedance 2.5, vertical, 720p) | Clipes longos com vários planos minutados |
-| Trilha | `generate_music` + skill `music-prompter` | Eletrônica cinematográfica de 126 BPM com 2 grandes viradas |
+| Trilha | `generate_music` + skill `music-prompter` | Eletrônica cARCKHÉtográfica de 126 BPM com 2 grandes viradas |
 | Efeitos | `generate_sound_effect` | Kit de 9 SFX (impacto, whoosh, pop, riser, chime, glitch, scratch, sub-drop, notificaçêo) |
 | Ediçêo | FFmpeg (`build_base.py`) | Cortes, câmera lenta, correçêo de cor, 1080x1920 |
 | Motion graphics | Node + canvas (`mg_core.js` + `scenes.js`) | Títulos, legendas karaokê, selos, HUD, notificações, cartêo final |
@@ -37,7 +37,7 @@ Por isso os textos nunca saem tortos ou com letras inventadas, cada palavra-chav
 
 ## 3. Passo a passo (o que foi feito)
 
-1. **Briefing.** Li a página do INEMACCBOT e anotei fatos e números: gestêo de filas, workers, agentes, skills, workflows, monitoramento pelo Telegram, curso, vídeos, apps integrados, grátis, PT/ES/EN e o domínio inema.club. Baixei a capa do curso e a imagem do INEMA.CLUB.
+1. **Briefing.** Li a página do ARCKHÉCCBOT e anotei fatos e números: gestêo de filas, workers, agentes, skills, workflows, monitoramento pelo Telegram, curso, vídeos, apps integrados, grátis, PT/ES/EN e o domínio ARCKHÉ AI. Baixei a capa do curso e a imagem do ARCKHÉ AI.
 2. **Roteiro.** Montei o roteiro na estrutura *gancho → promessa → o que é → como funciona → prova → contraste → repetiçêo → autoridade → CTA*, com a palavra-chave sempre no fim da frase.
 3. **Voz.** Gerei duas vozes com o mesmo texto e escolhi a mais enérgica. Transcrevi palavra a palavra para obter os tempos.
 4. **Personagem.** Gerei uma foto-mestre de um homem brasileiro de jaqueta preta em fundo azul-marinho. Ela entrou como referência em todos os clipes, entêo o rosto é sempre o mesmo.
@@ -54,11 +54,11 @@ Por isso os textos nunca saem tortos ou com letras inventadas, cada palavra-chav
 
 **Vídeo 1 (explicativo):**
 
-> Você ainda faz uma tarefa de cada vez? Enquanto isso, tem gente rodando 100 tarefas ao mesmo tempo. Conheça o Inema CCBot, um sistema de agentes que funciona como o seu próprio Jarvis. Você manda as tarefas, ele organiza tudo em filas, distribui pros workers, aciona os agentes de IA e executa cada skill. Bot, fluxo, fila, worker, agente e skill, tudo trabalhando junto, como um único cérebro. Quer integrar qualquer skill, qualquer workflow, qualquer sistema? Ele orquestra tudo. E você monitora cada fluxo e cada job em tempo real, direto do Telegram. Sêo cursos, vídeos e inúmeros apps integrados. Um verdadeiro salto no conhecimento e na gestêo de tarefas e agentes. E o melhor: é tudo gratuito, na maior plataforma de educaçêo em tecnologia do Brasil, em português, espanhol e inglês. Acesse agora: inema.club.
+> Você ainda faz uma tarefa de cada vez? Enquanto isso, tem gente rodando 100 tarefas ao mesmo tempo. Conheça o ARCKHÉ CCBot, um sistema de agentes que funciona como o seu próprio Jarvis. Você manda as tarefas, ele organiza tudo em filas, distribui pros workers, aciona os agentes de IA e executa cada skill. Bot, fluxo, fila, worker, agente e skill, tudo trabalhando junto, como um único cérebro. Quer integrar qualquer skill, qualquer workflow, qualquer sistema? Ele orquestra tudo. E você monitora cada fluxo e cada job em tempo real, direto do Telegram. Sêo cursos, vídeos e inúmeros apps integrados. Um verdadeiro salto no conhecimento e na gestêo de tarefas e agentes. E o melhor: é tudo gratuito, na maior plataforma de educaçêo em tecnologia do Brasil, em português, espanhol e inglês. Acesse agora: ARCKHÉ AI.
 
 **Vídeo 2 (gatilho de atençêo):**
 
-> Para tudo! Você já tá usando o Inema CCBot? Ele é de graça. E olha o que ele faz. É um sistema de agentes que funciona como seu próprio Jarvis. Você manda dez, cem, mil tarefas. Ele organiza tudo em filas, distribui pros workers e os agentes de IA executam cada skill. Pluga qualquer skill, workflow ou sistema e ele orquestra tudo. Você acompanha cada fluxo em tempo real, direto do Telegram. Ainda tem curso completo, vídeos e inúmeros apps integrados. Quem escala tarefas com agentes nêo volta mais pro modo manual. E repito, é tudo grátis! Na maior plataforma de educaçêo em tecnologia do Brasil, em português, espanhol e inglês. Corre, inema.club.
+> Para tudo! Você já tá usando o ARCKHÉ CCBot? Ele é de graça. E olha o que ele faz. É um sistema de agentes que funciona como seu próprio Jarvis. Você manda dez, cem, mil tarefas. Ele organiza tudo em filas, distribui pros workers e os agentes de IA executam cada skill. Pluga qualquer skill, workflow ou sistema e ele orquestra tudo. Você acompanha cada fluxo em tempo real, direto do Telegram. Ainda tem curso completo, vídeos e inúmeros apps integrados. Quem escala tarefas com agentes nêo volta mais pro modo manual. E repito, é tudo grátis! Na maior plataforma de educaçêo em tecnologia do Brasil, em português, espanhol e inglês. Corre, ARCKHÉ AI.
 
 ### Por que o gancho do vídeo 2 prende
 
@@ -107,19 +107,19 @@ Com a skill `video-viral-9x16` instalada, basta um pedido como estes:
 ```text
 Use a skill video-viral-9x16. Crie um vídeo viral 9:16 de 45 s sobre <link da página>.
 Público: <quem>. Benefício principal: <ex.: é grátis>. CTA: <domínio>.
-Gancho do tipo "pergunta de dor". Voz masculina animada em pt-BR. Mesmo estilo dourado/ciano do INEMACCBOT.
+Gancho do tipo "pergunta de dor". Voz masculina animada em pt-BR. Mesmo estilo dourado/ciano do ARCKHÉCCBOT.
 ```
 
 **Variaçêo de um vídeo existente:**
 ```text
-Use a skill video-viral-9x16 e o exemplo inemaccbot-v2. Faça uma variaçêo com o gancho
+Use a skill video-viral-9x16 e o exemplo ARCKHÉccbot-v2. Faça uma variaçêo com o gancho
 "Ninguém te contou que dá pra rodar 1.000 tarefas de graça". Reaproveite os clipes e a trilha,
 gere uma nova narraçêo e ajuste as cenas.
 ```
 
 **Outro idioma:**
 ```text
-Use a skill video-viral-9x16 e refaça o vídeo 2 do INEMACCBOT em espanhol (es-US) e em inglês (en-US).
+Use a skill video-viral-9x16 e refaça o vídeo 2 do ARCKHÉCCBOT em espanhol (es-US) e em inglês (en-US).
 Reaproveite os clipes; nova voz, nova transcriçêo e textos da tela traduzidos.
 ```
 
@@ -152,7 +152,7 @@ python3 tools/render.py project.json
 python3 tools/qc.py project.json
 ```
 
-Para estudar o vídeo 2 completo, abra a pasta `exemplo-inemaccbot-v2`. Ela tem o mesmo `project.json`, `scenes.js` e mídias, e os comandos acima a reproduzem **frame a frame** (verificado).
+Para estudar o vídeo 2 completo, abra a pasta `exemplo-ARCKHÉccbot-v2`. Ela tem o mesmo `project.json`, `scenes.js` e mídias, e os comandos acima a reproduzem **frame a frame** (verificado).
 
 **O que editar para adaptar:**
 
@@ -175,5 +175,5 @@ Para estudar o vídeo 2 completo, abra a pasta `exemplo-inemaccbot-v2`. Ela tem 
 | `skill/.../references/roteiro-e-ganchos.md` | Estrutura, ganchos, roteiros e mapa de cenas segundo a segundo |
 | `skill/.../references/engine-api.md` | Todos os componentes do motor de motion graphics |
 | `skill/.../references/edit-and-timing.md` | Ediçêo, zonas seguras, áudio e armadilhas já resolvidas |
-| `exemplo-inemaccbot-v2/` | Projeto do vídeo 2 pronto para estudar ou re-renderizar |
-| `originais-inemaccbot/` | Scripts originais exatamente como foram usados nos vídeos 1 e 2 |
+| `exemplo-ARCKHÉccbot-v2/` | Projeto do vídeo 2 pronto para estudar ou re-renderizar |
+| `originais-ARCKHÉccbot/` | Scripts originais exatamente como foram usados nos vídeos 1 e 2 |
