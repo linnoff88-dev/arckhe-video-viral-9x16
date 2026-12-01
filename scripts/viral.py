@@ -3,7 +3,7 @@
 import argparse, json, math, shutil, subprocess, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-TOOLS = ROOT / 'skill/video-viral-9x16/scripts'
+TOOLS = ROOT / 'skill/arckhe-video-viral-9x16/scripts'
 
 def validate(path):
     p = json.loads(path.read_text()); base = path.parent

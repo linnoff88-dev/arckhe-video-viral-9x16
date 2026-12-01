@@ -2,25 +2,26 @@
 
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>video-viral-9x16 — Do roteiro ao vídeo vertical</title>
 <meta name="description" content="Kit local de vídeo vertical: cenas, legendas, mixagem e render, com exemplo completo e validaçêo.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-video-viral-9x16/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-video-viral-9x16/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-video-viral-9x16/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -51,7 +52,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -85,7 +86,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -121,7 +122,7 @@ body.light nav{background:rgba(246,247,249,.95)} nav .wrap{gap:12px} nav .brand{
     
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span> 
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/video-viral-9x16" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-video-viral-9x16" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -134,10 +135,10 @@ body.light nav{background:rgba(246,247,249,.95)} nav .wrap{gap:12px} nav .brand{
       <p class="lead">Transforme clipes, voz e uma ideia clara em um vídeo com cortes, palavras em destaque e som sincronizado.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/video-viral-9x16" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-video-viral-9x16" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Kit de produçêo de vídeos verticais"></figure> 
+    <figure><img src="../capa/capa.png" alt="Kit de produçêo de vídeos verticais"></figure> 
   </div>
 </header>
 
@@ -151,7 +152,7 @@ body.light nav{background:rgba(246,247,249,.95)} nav .wrap{gap:12px} nav .brand{
   <span class="chip">O que é</span>
   <h2>Um método. Um motor. Um exemplo completo.</h2>
   <p class="sub">Os arquivos fornecidos foram organizados para você estudar, executar e adaptar. “Viral” descreve o estilo de ediçêo; nêo é promessa de alcance.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Etapas de produçêo do vídeo" loading="lazy" style="width:100%;display:block"></figure> 
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Etapas de produçêo do vídeo" loading="lazy" style="width:100%;display:block"></figure> 
   <div class="grid g3">
     <div class="card"><h3>🎬 Edite a intençêo</h3><p>O roteiro define gancho, benefício e chamada final. O project.json guarda cortes e tempos; scenes.js controla a apresentaçêo.</p></div>
     <div class="card"><h3>🎬 Sincronize as camadas</h3><p>Texto animado e legendas usam os tempos de cada palavra. A música abaixa durante a fala e os efeitos entram nas deixas.</p></div>
@@ -177,7 +178,7 @@ body.light nav{background:rgba(246,247,249,.95)} nav .wrap{gap:12px} nav .brand{
   <p class="sub">Recomendado: Linux, Node.js 18+, Python 3.10+ e FFmpeg com ffprobe. A instalaçêo baixa dependências; o render usa arquivos locais.</p>
   <div class="grid g3">
     <div class="card"><h3>Preparar o ambiente</h3><p>Clone o repositório e instale as dependências Python em um ambiente isolado e o motor Canvas no Node.</p><pre><span class="c"># comando</span>
-git clone https://github.com/linnoff88-dev/video-viral-9x16.git
+git clone https://github.com/linnoff88-dev/arckhe-video-viral-9x16.git
 cd video-viral-9x16
 bash scripts/setup.sh</pre></div>
     
@@ -202,7 +203,7 @@ bash scripts/setup.sh</pre></div>
   <span class="chip">Exemplos</span>
   <h2>O exemplo ARCKHÉCCBOT v2</h2>
   <p class="sub">48 segundos, 20 trechos na montagem, vídeo 1080 × 1920 a 30 fps. Conteúdo e mídias do kit original, em português.</p>
-<div class="ex"><figure><img src="assets/review.jpg" alt="Seis quadros do exemplo original em português" loading="lazy"><figcaption>Prévia renderizada pelo motor local. Texto do exemplo em português.</figcaption></figure><div class="card"><h3>Arquivos de saída</h3><p>O vídeo fica em exemplo-ARCKHÉccbot-v2/out/ARCKHÉCCBOT_v2_9x16.mp4. A folha técnica fica em out/qc/final_sheet.jpg. O QC informa loudness; a revisêo humana deve conferir voz, música e legibilidade.</p><p><a href="../GUIA-videos-virais-9x16.pdf">Baixar o guia original em PDF</a></p><p><a href="https://github.com/linnoff88-dev/video-viral-9x16/tree/main/skill/video-viral-9x16/references">Biblioteca de prompts e referências</a></p></div></div>
+<div class="ex"><figure><img src="assets/review.jpg" alt="Seis quadros do exemplo original em português" loading="lazy"><figcaption>Prévia renderizada pelo motor local. Texto do exemplo em português.</figcaption></figure><div class="card"><h3>Arquivos de saída</h3><p>O vídeo fica em exemplo-ARCKHÉccbot-v2/out/ARCKHÉCCBOT_v2_9x16.mp4. A folha técnica fica em out/qc/final_sheet.jpg. O QC informa loudness; a revisêo humana deve conferir voz, música e legibilidade.</p><p><a href="../GUIA-videos-virais-9x16.pdf">Baixar o guia original em PDF</a></p><p><a href="https://github.com/linnoff88-dev/arckhe-video-viral-9x16/tree/main/skill/arckhe-video-viral-9x16/references">Biblioteca de prompts e referências</a></p></div></div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
@@ -217,7 +218,7 @@ bash scripts/setup.sh</pre></div>
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">Node Canvas</div><div class="pill">FFmpeg</div>
     <p style="margin-top:18px">video-viral-9x16 · Conteúdo educativo gratuito ·
-      <a href="https://github.com/linnoff88-dev/video-viral-9x16">linnoff88-dev/video-viral-9x16</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-video-viral-9x16">linnoff88-dev/video-viral-9x16</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

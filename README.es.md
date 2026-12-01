@@ -1,6 +1,6 @@
 # video-viral-9x16
 
-[![Vídeos verticales](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Vídeos verticales](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-viral-9x16/guia/es/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ video-viral-9x16 es un kit de producción de vídeos verticales para quienes cre
 
 ## Guía de uso
 
-[Guía completa](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[Guía completa](https://linnoff88-dev.github.io/arckhe-video-viral-9x16/guia/es/)
 
 ## Ejecutar
 
 ```bash
-git clone https://github.com/linnoff88-dev/video-viral-9x16.git
+git clone https://github.com/linnoff88-dev/arckhe-video-viral-9x16.git
 cd video-viral-9x16
 bash scripts/setup.sh
 .venv/bin/python scripts/viral.py validate exemplo-ARCKHÉccbot-v2/project.json
@@ -35,7 +35,7 @@ python3 -m unittest discover -s tests
 
 ## Contenido
 
-- `skill/video-viral-9x16/`: skill local, scripts canónicos, motor, fuentes, plantillas y referencias.
+- `skill/arckhe-video-viral-9x16/`: skill local, scripts canónicos, motor, fuentes, plantillas y referencias.
 - `exemplo-ARCKHÉccbot-v2/`: ejemplo completo de 48 segundos, con archivos multimedia en portugués.
 - `originais-ARCKHÉccbot/`: fuentes históricas v1/v2 conservadas.
 - `docs/`: documentos adicionales y skill Manus original (en portugués).

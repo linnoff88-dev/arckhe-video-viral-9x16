@@ -47,7 +47,7 @@ Leia antes de começar: `/home/ubuntu/skills/video-generation/SKILL.md` (regras 
 
 ### 2. Projeto
 ```bash
-bash /home/ubuntu/skills/video-viral-9x16/scripts/new_project.sh /home/ubuntu/<projeto>
+bash /home/ubuntu/skills/arckhe-video-viral-9x16/scripts/new_project.sh /home/ubuntu/<projeto>
 # ou, para partir do vídeo 2 completo: ... new_project.sh /home/ubuntu/<projeto> --example ARCKHÉccbot-v2
 ```
 

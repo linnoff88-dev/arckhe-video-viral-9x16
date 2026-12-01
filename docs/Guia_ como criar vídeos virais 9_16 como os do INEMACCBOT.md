@@ -135,7 +135,7 @@ Produto: <link>.
 
 ```bash
 # 1. criar o projeto (copia motor, fontes, ferramentas e modelos)
-bash video-viral-9x16/scripts/new_project.sh meu-video
+bash arckhe-video-viral-9x16/scripts/new_project.sh meu-video
 cd meu-video
 # 2. colocar narracao.wav em audio/ e transcrever (no Manus)
 manus-speech-to-text audio/narracao.wav -g word
@@ -170,7 +170,7 @@ Para estudar o vídeo 2 completo, abra a pasta `exemplo-ARCKHÉccbot-v2`. Ela te
 
 | Pasta ou arquivo | O que é |
 |---|---|
-| `skill/video-viral-9x16/` | A skill completa: `SKILL.md`, scripts, motor, fontes, modelos e referências |
+| `skill/arckhe-video-viral-9x16/` | A skill completa: `SKILL.md`, scripts, motor, fontes, modelos e referências |
 | `skill/.../references/prompts.md` | Prompts de personagem, das 5 cenas, da voz, da trilha e dos 9 SFX |
 | `skill/.../references/roteiro-e-ganchos.md` | Estrutura, ganchos, roteiros e mapa de cenas segundo a segundo |
 | `skill/.../references/engine-api.md` | Todos os componentes do motor de motion graphics |
