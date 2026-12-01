@@ -1,6 +1,6 @@
 # video-viral-9x16
 
-[![Vídeos verticais](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-viral-9x16/guia/index.html)
+[![Vídeos verticais](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-viral-9x16/guia/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ O video-viral-9x16 é um kit de produção de vídeos verticais para quem cria c
 
 ## Guia de uso
 
-[Guia completo](https://linnoff88-dev.github.io/arckhe-video-viral-9x16/guia/index.html)
+[Guia completo](https://linnoff88-dev.github.io/arckhe-video-viral-9x16/guia/)
 
 ## Executar
 
