@@ -1,14 +1,14 @@
 # ARCKHÉCCBOT viral video – production manifest
 
-## Source facts (https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html)
+## Source facts (https://eventos.ARCKHÉ AI/ARCKHÉccbot.html)
 - ARCKHÉCCBOT is not just a Telegram bot: it is the gateway + orchestrator that receives commands, creates jobs, controls queues and keeps flow state.
 - 6 components: Bot (conecta o usuário) → Fluxo (coordena) → Fila (organiza) → Worker (processa) → Agente (opera a IA) → Skill (executa).
 - Two modes: simple task Bot→Fila→Worker→Agente→Skill; multi-step process via Fluxo (state machine, pause/approval/resume).
 - Course: 10 modules, practical case Promoavatar (/promoavatar <assunto>), HeyGen avatar step, human approval.
 - Telegram commands: /skills /fluxos /fila /status /jobs /cancelar /refazer /furar /pronto /limpar.
-- Playlist: https://www.youtube.com/playlist?list=PLIhOqPRYEv-I ; community https://ARCKHÉ.pro ; support https://t.me/apoioARCKHÉ
+- Playlist: https://www.youtube.com/playlist?list=PLIhOqPRYEv-I ; community https://ARCKHÉ AI ; support https://t.me/apoioARCKHÉ
 - ARCKHÉ AI (https://www.ARCKHÉ AI/): Brazilian practical AI education platform, PT/EN/ES. Brand: dark navy/black, gold #FFC531, cyan #22D3EE.
-- Assets: assets/capa-ARCKHÉccbot.jpg (https://eventos.ARCKHÉ.pro/capa-ARCKHÉccbot.jpg), assets/ARCKHÉ_hero.png (https://www.ARCKHÉ AI/doc/ARCKHÉ-hero-aprenda-pratique-evolua.webp)
+- Assets: assets/capa-ARCKHÉccbot.jpg (https://eventos.ARCKHÉ AI/capa-ARCKHÉccbot.jpg), assets/ARCKHÉ_hero.png (https://www.ARCKHÉ AI/doc/ARCKHÉ-hero-aprenda-pratique-evolua.webp)
 
 ## Generated assets
 - assets/hero_char.png – character master (gpt-image-2.5), 1440x2560
