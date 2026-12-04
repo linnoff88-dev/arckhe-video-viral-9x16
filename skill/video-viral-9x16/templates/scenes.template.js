@@ -19,7 +19,7 @@ module.exports = (K) => {
       { kicker: 'E VOCÊ', title: 'ACOMPANHA', sub: 'TUDO EM TEMPO REAL', icon: 'bolt' },
     ],
     proofTitle: 'DIRETO NO CELULAR',
-    notifs: [['PRODUTO X', 'Tarefa concluída', 'check'], ['PRODUTO X', '3 tarefas na fila', 'play'], ['PRODUTO X', 'Aguardando aprovaçêo', 'dot']],
+    notifs: [['PRODUTO X', 'Tarefa concluída', 'check'], ['PRODUTO X', '3 tarefas na fila', 'play'], ['PRODUTO X', 'Aguardando aprovação', 'dot']],
     repeat: ['E REPITO:', 'É TUDO', 'GRÁTIS!'],
     endKicker: 'CORRE!', brand: 'SUAMARCA.COM', endLine: 'GRÁTIS · PORTUGUÊS · ESPAÑOL · ENGLISH', cta: 'ACESSE AGORA  ›',
     endImage: 'hero', // key in project.json "images" (optional)

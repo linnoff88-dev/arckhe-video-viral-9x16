@@ -4,7 +4,7 @@ Comece pelo **GUIA-videos-virais-9x16.pdf** (ou `.md`).
 
 | Pasta | Conteúdo |
 |---|---|
-| `skill/arckhe-video-viral-9x16/` | Skill do Manus: `SKILL.md`, scripts, motor de motion graphics, fontes, modelos e referências (prompts, roteiro, ganchos, ediçêo) |
+| `skill/arckhe-video-viral-9x16/` | Skill do Manus: `SKILL.md`, scripts, motor de motion graphics, fontes, modelos e referências (prompts, roteiro, ganchos, edição) |
 | `exemplo-ARCKHÉccbot-v2/` | Projeto completo do vídeo 2 com clipes, voz, trilha e SFX |
 | `originais-ARCKHÉccbot/` | Scripts originais exatamente como foram usados nos vídeos 1 e 2 |
 

@@ -23,7 +23,7 @@ SEGS = [
     (23.55, 26.25, 'B', 6.125, 2.70, '1x', 0),   # dashboards - "acompanha cada fluxo em tempo real"
     (26.25, 27.65, 'A', 12.375, 1.225, 'mci', 0),  # phone - "direto do Telegram"
     (27.65, 31.55, 'B', 8.83, 3.34, 'blend', 10),  # blurred bg - course
-    (31.55, 35.55, 'E', 2.20, 5.20, '1x', 0),    # chaos -> snap -> hall (1.3x) - "nêo volta mais pro modo manual"
+    (31.55, 35.55, 'E', 2.20, 5.20, '1x', 0),    # chaos -> snap -> hall (1.3x) - "não volta mais pro modo manual"
     (35.55, 37.70, 'B', 12.20, 2.15, '1x', 0),   # man turn/smile - "E repito, é tudo grátis!"
     (37.70, 42.90, 'C', 0.90, 5.20, '1x', 0),    # globe - platform + languages
     (42.90, 48.00, None, 0, 0, 'black', 0),      # end card

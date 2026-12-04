@@ -375,9 +375,9 @@ function S7_monitor(ctx, t) {
   // messages
   const msgs = [
     { me: true, s: '/fluxos', w: 'fluxo', d: -0.15 },
-    { me: false, s: 'promoavatar · aguardando aprovaçêo', w: 'e', d: 0.0, ic: 'dot', col: GOLD },
+    { me: false, s: 'promoavatar · aguardando aprovação', w: 'e', d: 0.0, ic: 'dot', col: GOLD },
     { me: true, s: '/jobs', w: 'job', d: -0.15 },
-    { me: false, s: '12 concluídos · 3 em execuçêo', w: 'tempo', d: 0.0, ic: 'check', col: GREEN },
+    { me: false, s: '12 concluídos · 3 em execução', w: 'tempo', d: 0.0, ic: 'check', col: GREEN },
   ];
   let after = 30.5;
   msgs.forEach((m, i) => {
@@ -451,10 +451,10 @@ function S10_free(ctx, t) {
     const sp = prog(t, tg + 0.12, tg + 0.7);
     if (sp > 0 && sp < 1) { ctx.save(); ctx.globalAlpha = (1 - sp) * 0.8; ctx.strokeStyle = GOLD; ctx.lineWidth = 8; ctx.beginPath(); ctx.ellipse(W / 2, 560, 420 + sp * 500, 170 + sp * 300, -0.05, 0, 7); ctx.stroke(); ctx.restore(); }
   }
-  const tp = at('maior', 43.0) - 0.1, te = at('educaçêo', 44.2) - 0.1, tb = at('brasil', 45.4) - 0.1;
+  const tp = at('maior', 43.0) - 0.1, te = at('educação', 44.2) - 0.1, tb = at('brasil', 45.4) - 0.1;
   { const pa = env(t, tp, b, 0.25, 0.1); if (pa > 0) { const g = ctx.createRadialGradient(W / 2, 900, 60, W / 2, 900, 560); g.addColorStop(0, `rgba(0,0,0,${0.62 * pa})`); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 600, W, 700); } }
   txt(ctx, 'NA MAIOR PLATAFORMA DE', W / 2, 800, { font: 'MBlack', size: 52, alpha: env(t, tp, b, 0.18, 0.1), stroke: 'rgba(0,0,0,0.65)', sw: 10 });
-  txt(ctx, 'EDUCAÇêO EM TECNOLOGIA', W / 2, 870, { font: 'MBlack', size: 52, alpha: env(t, te, b, 0.18, 0.1), stroke: 'rgba(0,0,0,0.65)', sw: 10 });
+  txt(ctx, 'EDUCAÇÃO EM TECNOLOGIA', W / 2, 870, { font: 'MBlack', size: 52, alpha: env(t, te, b, 0.18, 0.1), stroke: 'rgba(0,0,0,0.65)', sw: 10 });
   txt(ctx, 'DO BRASIL', W / 2, 965, { font: 'Anton', size: 104, color: (c, s) => goldGrad(c, -s / 2, s / 2), stroke: 'rgba(0,0,0,0.9)', sw: 16, glow: 'rgba(0,0,0,0.9)', blur: 30, alpha: env(t, tb, b, 0.12, 0.1), scale: lerp(1.3, 1, eOut5(prog(t, tb, tb + 0.2))) });
   const langs = [['PT', 'PORTUGUÊS', 'português', 46.3], ['ES', 'ESPAÑOL', 'espanhol', 46.9], ['EN', 'ENGLISH', 'inglês', 47.5]];
   const xs = [W / 2 - 340, W / 2, W / 2 + 340];
