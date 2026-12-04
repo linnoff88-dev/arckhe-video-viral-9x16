@@ -1,6 +1,6 @@
 # video-viral-9x16
 
-[![Vertical videos](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-viral-9x16/guia/en/)
+[![Vertical videos](https://linnoff88-dev.github.io/arckhe-video-viral-9x16/guia/)](https://linnoff88-dev.github.io/arckhe-video-viral-9x16/guia/en/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
