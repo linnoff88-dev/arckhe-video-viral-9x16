@@ -1,6 +1,6 @@
 ---
 name: video-viral-9x16
-description: Produz vídeos verticais 9:16 virais de divulgação (Reels, TikTok, Shorts) para produtos, cursos, apps e plataformas a partir de um link ou briefing. O pipeline cobre gancho forte, narração IA em PT/ES/EN, personagem consistente, B-roll cARCKHÉtográfico Seedance, motion graphics dourado/ciano sincronizado palavra a palavra, legendas karaokê, trilha com viradas nas palavras-chave, SFX e master -14 LUFS. Use quando pedirem "vídeo viral", "vídeo para Reels/TikTok", "vídeo de divulgação vertical", "vídeo explicando esta página" ou uma nova versão/variação dos vídeos ARCKHÉCCBOT.
+description: Produz vídeos verticais 9:16 virais de divulgação (Reels, TikTok, Shorts) para produtos, cursos, apps e plataformas a partir de um link ou briefing. O pipeline cobre gancho forte, narração IA em PT/ES/EN, personagem consistente, B-roll cinematográfico Seedance, motion graphics dourado/ciano sincronizado palavra a palavra, legendas karaokê, trilha com viradas nas palavras-chave, SFX e master -14 LUFS. Use quando pedirem "vídeo viral", "vídeo para Reels/TikTok", "vídeo de divulgação vertical", "vídeo explicando esta página" ou uma nova versão/variação dos vídeos ARCKHÉCCBOT.
 ---
 
 # Vídeo viral 9:16 (pipeline ARCKHÉCCBOT)

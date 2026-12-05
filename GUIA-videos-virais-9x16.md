@@ -28,7 +28,7 @@ Por isso os textos nunca saem tortos ou com letras inventadas, cada palavra-chav
 | Sincronia | `manus-speech-to-text -g word` | Tempo de início e fim de cada palavra falada |
 | Personagem | `generate_image` (gpt-image-2.5) | Um "ator" fixo, usado como referência em todas as cenas |
 | Cenas | `generate_video` (Seedance 2.5, vertical, 720p) | Clipes longos com vários planos minutados |
-| Trilha | `generate_music` + skill `music-prompter` | Eletrônica cARCKHÉtográfica de 126 BPM com 2 grandes viradas |
+| Trilha | `generate_music` + skill `music-prompter` | Eletrônica cinematográfica de 126 BPM com 2 grandes viradas |
 | Efeitos | `generate_sound_effect` | Kit de 9 SFX (impacto, whoosh, pop, riser, chime, glitch, scratch, sub-drop, notificação) |
 | Edição | FFmpeg (`build_base.py`) | Cortes, câmera lenta, correção de cor, 1080x1920 |
 | Motion graphics | Node + canvas (`mg_core.js` + `scenes.js`) | Títulos, legendas karaokê, selos, HUD, notificações, cartão final |

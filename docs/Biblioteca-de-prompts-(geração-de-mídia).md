@@ -21,7 +21,7 @@ Photorealistic studio portrait of a Brazilian man in his early 30s, short curly 
 neatly trimmed full beard, warm brown skin, confident subtle smile. He wears a black zip-up bomber jacket over a
 charcoal t-shirt and a silver smartwatch, hands loosely clasped at waist height. Deep navy-blue seamless background,
 warm amber key light from the left, cool blue rim light from the right, 85mm lens, shallow depth of field,
-cARCKHÉtic color grade, vertical framing from mid-thigh up, ultra-detailed skin texture.
+cinematic color grade, vertical framing from mid-thigh up, ultra-detailed skin texture.
 ```
 
 Variações úteis: trocar etnia/idade/roupa conforme o público; manter fundo escuro (o overlay dourado/ciano se destaca melhor).
@@ -44,7 +44,7 @@ Estrutura que funciona: **um clipe longo com vários planos e minutagem explíci
 ### Clipe A - "da dor à máquina de agentes" (22 s)
 
 ```text
-CARCKHÉtic vertical commercial, same man from the reference image in every shot, dark teal-and-amber sci-fi look.
+Cinematic vertical commercial, same man from the reference image in every shot, dark teal-and-amber sci-fi look.
 Shot 1 (0-4s): night, he sits at a cluttered desk lit by a monitor showing a slow progress dashboard with a red error
 badge; he rubs his face, exhausted and frustrated.
 Shot 2 (4-6s): he stands up in a vast dark hall; thousands of glowing golden particles burst outward around him.
@@ -61,7 +61,7 @@ Smooth camera moves, volumetric light, high contrast, photorealistic, no readabl
 ### Clipe B - "orquestração e monitoramento" (16 s)
 
 ```text
-CARCKHÉtic vertical commercial, same man from the reference image, dark navy background with amber and cyan holograms.
+Cinematic vertical commercial, same man from the reference image, dark navy background with amber and cyan holograms.
 Shot 1 (0-2.7s): close-up, his fingers pick up a glowing amber holographic cube and plug it into a chain of connected cubes.
 Shot 2 (2.7-6.1s): a holographic map; a bright node in the center lights up and golden connections spread out into a
 dense network.
@@ -77,7 +77,7 @@ Photorealistic, volumetric light, smooth camera, no readable text.
 ```text
 A glowing golden holographic Earth globe rotating slowly over a reflective black floor, South America facing camera.
 Light arcs launch from Brazil and connect to cities on every continent, multiplying until the globe is wrapped in
-golden routes. Teal ambient haze, cARCKHÉtic, photorealistic, no text.
+golden routes. Teal ambient haze, cinematic, photorealistic, no text.
 ```
 
 ### Clipe D - gancho "PARE" (10 s, vídeo 2)
@@ -96,7 +96,7 @@ Photorealistic, punchy, no readable text.
 ### Clipe E - "do caos manual ao exército de agentes" (10 s, vídeo 2)
 
 ```text
-Vertical cARCKHÉtic transformation, same man from the reference image.
+Vertical cinematic transformation, same man from the reference image.
 Shot 1 (0-4s): night office, he sits at a desk buried in paper, holding his head in stress while papers fly around him.
 Shot 2 (4-4.5s): he snaps his fingers; every flying paper freezes and turns into a glowing amber holographic task card.
 Shot 3 (4.5-6s): the cards organize themselves into neat rows around him.
@@ -130,7 +130,7 @@ Roteiros completos: ver `roteiro-e-ganchos.md`.
 ## 4. Trilha (`generate_music`)
 
 ```text
-High-energy cARCKHÉtic electronic trailer track for a vertical tech product ad, 126 BPM, 4/4, dark and triumphant.
+High-energy cinematic electronic trailer track for a vertical tech product ad, 126 BPM, 4/4, dark and triumphant.
 Structure: 0-3s tense riser with ticking hi-hats and a reverse cymbal; at 3s a HARD drop with punchy sidechained
 synth bass, huge drums and bright arpeggiated synths; 3-37s driving groove with small 8-bar build-ups and fills;
 37-43s breakdown with filtered pads and rising tension; at 44s the biggest drop of the track; ends on a final
@@ -148,7 +148,7 @@ Kit padrão (deixe o modelo escolher a duração):
 
 | Arquivo | Prompt |
 |---|---|
-| `impact.mp3` | Deep cARCKHÉtic boom impact with sub-bass hit and short metallic tail, trailer style |
+| `impact.mp3` | Deep cinematic boom impact with sub-bass hit and short metallic tail, trailer style |
 | `whoosh.mp3` | Fast airy whoosh transition, swish passing left to right, clean, short |
 | `pop.mp3` | Short bright UI pop, bubbly click for a graphic appearing on screen |
 | `riser.mp3` | Tension riser, rising synth noise sweep building up for 3 seconds and stopping abruptly |
